@@ -8,7 +8,7 @@
   },
   {
     "instituicao": "IFPI",
-    "titulo": "Pesquisa do PPGEM/IFPI avalia o uso da biomassa da aguapé para remover metais tóxicos da água do Rio Poti",
+    "titulo": "Pesquisa do PPGEM avalia o uso da biomassa da aguapé para remover metais tóxicos da água do Rio Poti",
     "url": "https://www.ifpi.edu.br/noticias/pesquisa-do-ppgem-ifpi-avalia-o-uso-da-biomassa-da-aguape-para-remover-metais-toxicos-da-agua-do-rio-poti",
     "resumo": null,
     "data": null
@@ -64,8 +64,15 @@
   },
   {
     "instituicao": "UFPI",
-    "titulo": "STI/UFPI implantará autenticação de dois fatores nos sistemas SIG a partir de 21 de dezembro",
-    "url": "https://ufpi.br/ultimas-noticias-ufpi/70541-sti-ufpi-implantara-autenticacao-de-dois-fatores-nos-sistemas-sig-a-partir-de-21-de-dezembro",
+    "titulo": "Pharma Tech 2026 aborda Farmacologia, Inteligência Artificial e Inovação em Saúde",
+    "url": "https://ufpi.br/ultimas-noticias-ufpi/70546-pharma-tech-2026-aborda-farmacologia-inteligencia-artificial-e-inovacao-em-saude",
+    "resumo": null,
+    "data": null
+  },
+  {
+    "instituicao": "UESPI",
+    "titulo": "Professora da UESPI lança coletânea sobre os desafios da educação no século XXI",
+    "url": "https://uespi.br/professora-da-uespi-lanca-coletanea-sobre-os-desafios-da-educacao-no-seculo-xxi/",
     "resumo": null,
     "data": null
   },
@@ -92,15 +99,8 @@
   },
   {
     "instituicao": "UESPI",
-    "titulo": "Resultado Final da Seleção para Ingresso no Programa AFIRMASUS (Editais 05 e 06/2026 – CLAA / AFIRMASUS / PREX / UESPI)",
-    "url": "https://uespi.br/resultado-final-da-selecao-para-ingresso-no-programa-afirmasus-editais-05-e-06-2026-claa-afirmasus-prex-uespi/",
-    "resumo": null,
-    "data": null
-  },
-  {
-    "instituicao": "UESPI",
-    "titulo": "Resultado Preliminar do Edital PPGL/PROP/UESPI Nº 028/2026",
-    "url": "https://uespi.br/resultado-preliminar-do-edital-ppgl-prop-uespi-no-028-2026/",
+    "titulo": "Resultado preliminar da seleção de estágio em Direito na Comissão Permanente de Licitação, em Teresina (Edital PREX/DAEC/SEE nº 89/2026)",
+    "url": "https://uespi.br/resultado-preliminar-da-selecao-de-estagio-em-direito-na-comissao-permanente-de-licitacao-em-teresina-edital-prex-daec-see-no-89-2026/",
     "resumo": null,
     "data": null
   }
