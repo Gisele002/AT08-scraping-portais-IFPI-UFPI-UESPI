@@ -1,0 +1,6 @@
+httpx
+beautifulsoup4
+pydantic>=2.0
+selenium
+pytest
+truststore

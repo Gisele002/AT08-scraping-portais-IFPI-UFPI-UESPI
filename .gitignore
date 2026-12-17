@@ -1,0 +1,7 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.vscode/
+coletor_ies_piaui_backup.py
